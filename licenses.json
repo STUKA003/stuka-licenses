@@ -1,0 +1,12 @@
+{
+  "keys": {
+    "STUKA-CLIENTE-001": {
+      "active": true,
+      "message": "Licença válida."
+    },
+    "STUKA-CLIENTE-002": {
+      "active": false,
+      "message": "Licença revogada."
+    }
+  }
+}
